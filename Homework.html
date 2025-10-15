@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extensions</title>
+    <style>
+        body {
+            background-color: #1a1a2e;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding-top: 30px;
+        }
+
+        .container {
+            width: 950px; 
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #c93a4f;
+            padding: 12px 20px; 
+            border-radius: 4px; 
+            font-size: 1.4em;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            margin-bottom: 5px; 
+        }
+
+        .header-placeholder {
+            width: 40px; 
+            height: 20px;
+            background-color: #fff;
+            opacity: 0.3;
+            border-radius: 4px;
+        }
+
+        .extensions-grid {
+            display: flex;
+            flex-wrap: wrap;
+          
+            gap: 20px; 
+            justify-content: space-between;
+        }
+
+        .card {
+            background-color: #33335b;
+            border-radius: 4px;
+            padding: 15px; 
+            width: calc((950px - 40px) / 3); 
+            min-height: 180px; 
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            box-sizing: border-box; 
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .icon {
+            width: 30px; 
+            height: 30px;
+            border-radius: 4px;
+            margin-right: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2em;
+            color: #1a1a2e;
+            font-weight: bold;
+        }
+
+        .dev-lens .icon { background-color: #f7a400; } 
+        .stylespy .icon { background-color: #9253c0; } 
+        .speedboost .icon { background-color: #c93a4f; } 
+        .jsonwizard .icon { background-color: #00bcd4; } 
+        .tabmaster .icon { background-color: #5d5d81; } 
+        .viewportbuddy .icon { background-color: #79d2a6; } 
+        .markupnotes .icon { background-color: #e55c5c; } 
+        .gridguides .icon { background-color: #8c8c8c; }
+        .palettepicker .icon { background-color: #33aaff; }
+        .linkchecker .icon { background-color: #66bb6a; }
+        .domsnapshot .icon { background-color: #ff8a65; } 
+        .consoleplus .icon { background-color: #5c6bc0; } 
+
+        .card-title {
+            font-size: 0.9em; 
+            font-weight: bold;
+        }
+
+        .card-description {
+            font-size: 0.85em;
+            margin-bottom: 15px;
+            line-height: 1.4;
+            flex-grow: 1;
+        }
+
+        .card-actions {
+            display: flex;
+            justify-content: flex-start;
+            gap: 8px; 
+            margin-top: 10px;
+        }
+
+        .btn {
+            padding: 6px 10px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.8em; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-remove {
+            background-color: #5d5d81;
+            color: #ffffff;
+            width: 65px;
+        }
+
+        .btn-click-me {
+            background-color: #8b8b9e;
+            color: #ffffff;
+            width: 80px;
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <div class="header">
+            Extensions
+            <div class="header-placeholder"></div>
+        </div>
+        <div class="extensions-grid">
+            <div class="card dev-lens">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">D</div>
+                        <div class="card-title">DevLens</div>
+                    </div>
+                    <div class="card-description">
+                        Quickly inspect page layouts and visualize element boundaries.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card stylespy">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">S</div>
+                        <div class="card-title">StyleSpy</div>
+                    </div>
+                    <div class="card-description">
+                        Instantly analyze and copy CSS from any webpage element.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card speedboost">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">S</div>
+                        <div class="card-title">SpeedBoost</div>
+                    </div>
+                    <div class="card-description">
+                        Optimizes browser resource usage to accelerate page loading.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card jsonwizard">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">J</div>
+                        <div class="card-title">JSONWizard</div>
+                    </div>
+                    <div class="card-description">
+                        Formats, validates, and prettifies JSON responses in-browser.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card tabmaster">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">T</div>
+                        <div class="card-title">TabMaster Pro</div>
+                    </div>
+                    <div class="card-description">
+                        Organizes browser tabs into groups and sessions.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card viewportbuddy">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">V</div>
+                        <div class="card-title">ViewportBuddy</div>
+                    </div>
+                    <div class="card-description">
+                        Simulates various screen resolutions directly within the browser.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card markupnotes">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">M</div>
+                        <div class="card-title">Markup Notes</div>
+                    </div>
+                    <div class="card-description">
+                        Enables annotation and notes directly onto webpages for collaborative debugging.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card gridguides">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">G</div>
+                        <div class="card-title">GridGuides</div>
+                    </div>
+                    <div class="card-description">
+                        Overlay customizable grids and alignment guides on any webpage.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card palettepicker">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">P</div>
+                        <div class="card-title">Palette Picker</div>
+                    </div>
+                    <div class="card-description">
+                        Instantly extracts color palettes from any webpage.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card linkchecker">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">L</div>
+                        <div class="card-title">LinkChecker</div>
+                    </div>
+                    <div class="card-description">
+                        Scans and highlights broken links on any page.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card domsnapshot">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">D</div>
+                        <div class="card-title">DOM Snapshot</div>
+                    </div>
+                    <div class="card-description">
+                        Capture and export DOM structures quickly.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+
+            <div class="card consoleplus">
+                <div class="card-content">
+                    <div class="card-header">
+                        <div class="icon">C</div>
+                        <div class="card-title">ConsolePlus</div>
+                    </div>
+                    <div class="card-description">
+                        Enhanced developer console with advanced filtering and logging.
+                    </div>
+                </div>
+                <div class="card-actions">
+                    <button class="btn btn-remove">Remove</button>
+                    <button class="btn btn-click-me">Click me</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
